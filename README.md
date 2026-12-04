@@ -1,7 +1,7 @@
-# Project 1: Geometry of Optimization Failure
+# Project: Geometry of Optimization Failure
 
 ## The Question
-Why does gradient descent—the engine of modern artificial intelligence—sometimes fail to find the best solution?
+Why does gradient descent sometimes fail to find the best solution?
 
 I built a from-scratch exploration of optimization landscapes in one and two dimensions using only NumPy and Matplotlib. No PyTorch. No TensorFlow. No autograd. I wrote every derivative, every update rule, and every plot myself.
 
@@ -22,18 +22,3 @@ I built a from-scratch exploration of optimization landscapes in one and two dim
 3. **Ill-conditioning causes zigzagging.** The Rosenbrock function exposes how narrow valleys defeat naive gradient descent.
 4. **Momentum and decay help, but do not cure.** They smooth the path and permit settling, yet no fixed schedule guarantees success on unknown landscapes.
 
-## Connection to My Studies
-
-This project closes the visible Calculus, Ordinary Differential Equations, and Numerical Analysis gaps in my undergraduate transcript. It is directly relevant to the MATHS-DISC Scientific Machine Learning track, where numerical stability and optimization geometry are foundational.
-
-## How to Run
-
-```bash
-pip install -r requirements.txt
-python -m src.gd_2d
-```
-
-Open `notebooks/project1_workshop.ipynb` for the full narrative with figures.
-
-## Author
-Sama Hussien Mohammed — BSc in Applied Statistics, graduating Spring 2027.
